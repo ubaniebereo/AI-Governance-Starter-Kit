@@ -403,4 +403,8 @@ text are retained. The software is provided as is, without warranty.
 
 ---
 
-Built as a learning and portfolio project. Contributions and forks welcome.
+Built by **Obinna Ubani-Ebere** as a learning and portfolio project.
+Contributions and forks welcome.
+
+Questions, feedback, or ideas for v2 — find me on
+[LinkedIn](https://www.linkedin.com/in/obinna-ubani-ebere-a93639351).
