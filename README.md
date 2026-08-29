@@ -28,6 +28,7 @@ approval decisions, and keep reviews on schedule.
 - [Known limitations](#known-limitations)
 - [Privacy and legal disclaimer](#privacy-and-legal-disclaimer)
 - [Roadmap](#roadmap)
+- [License](#license)
 
 ---
 
@@ -164,7 +165,7 @@ after customizing — see [Customizing templates and controls](#customizing-temp
 Requirements: Node.js 18.18 or newer (Node 20+ recommended) and npm.
 
 ```bash
-git clone <your-fork-url>
+git clone https://github.com/ubaniebereo/AI-Governance-Starter-Kit.git
 cd AI-Governance-Starter-Kit
 npm install
 npm run dev
@@ -393,6 +394,12 @@ reviewed by counsel and should be adapted and professionally reviewed before ado
 - Compliance framework mapping (NIST AI RMF subcategories, ISO/IEC 42001, EU AI Act risk tiers)
 - A vendor questionnaire portal for third-party responses
 - API integrations to discover shadow AI usage from identity and network telemetry
+
+## License
+
+Released under the [MIT License](LICENSE). You are free to use, modify, and
+distribute it, including commercially, provided the copyright notice and licence
+text are retained. The software is provided as is, without warranty.
 
 ---
 
